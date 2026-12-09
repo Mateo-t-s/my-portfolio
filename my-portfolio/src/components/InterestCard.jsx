@@ -7,3 +7,5 @@ function InterestCard() {
         </div>
     );
 }
+
+export default InterestCard;
