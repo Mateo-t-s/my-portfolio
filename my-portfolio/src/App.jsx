@@ -1,24 +1,27 @@
+import { HashRouter, Routes, Route } from 'react-router-dom'
+
+// components
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
-import Food from "./components/Food.jsx";
-import Card from "./components/Card.jsx";
-import InterestCard from "./components/InterestCard.jsx";
-import IMG from "./assets/IMG_2944.webp"
+
+// pages
+import Home from "./pages/Home.jsx";
+import About from "./pages/About.jsx";
+import Resume from "./pages/Resume.jsx";
+import Work from "./pages/Work.jsx";
 
 function App() {
   return (
-    <div>
-      <img src={IMG} alt="Profile" />
+    <HashRouter>
       <Header />
-      <main>
-        <h2>Welcome to my Website!</h2>
-        <Food />
-        <Food />
-      </main>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/work" element={<Work />} />
+        <Route path="/resume" element={<Resume />} />
+      </Routes>
       <Footer />
-      <Card />
-      <InterestCard />
-    </div>
+    </HashRouter>
   );
 }
 
