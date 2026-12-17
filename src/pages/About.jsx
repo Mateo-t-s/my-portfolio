@@ -1,6 +1,6 @@
 function About() {
   return (
-    <div className="p-8 grid grid-cols-2 items-center justify-items-center min-h-screen">
+    <div className="p-8 grid grid-cols-2 items-center justify-items-center min-h-screen bg-gradient-to-l from-black to-purple-600">
       <img src="./images/IMG_2292.jpg" className="w-50 rounded" />
       <div>
         <h2 className="text-3xl font-bold">About Me</h2>
